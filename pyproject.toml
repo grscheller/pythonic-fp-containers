@@ -27,8 +27,6 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-  "pythonic-fp-circulararray>=6.4,<7",
-  "pythonic-fp-fptools>=6.2,<7",
   "pythonic-fp-iterables>=6,<7",
 ]
 
